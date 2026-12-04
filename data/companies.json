@@ -6971,8 +6971,8 @@
     "nameEn": "Ever Glory",
     "fullNameEn": "",
     "industry": "14",
-    "website": "http://www.sunbrothers.com.tw",
-    "profileUpdatedAt": "2026-11-07T08:53:32.757Z"
+    "website": "https://everglory.tw",
+    "profileUpdatedAt": "2026-12-04T09:43:55.166Z"
   },
   "3490": {
     "market": "TPEx",
@@ -12974,8 +12974,8 @@
     "nameEn": "ABTK",
     "fullNameEn": "",
     "industry": "29",
-    "website": "https://holding.waferlock.com/",
-    "profileUpdatedAt": "2026-11-22T08:01:46.309Z"
+    "website": "https://www.abartek.com/",
+    "profileUpdatedAt": "2026-12-04T09:43:55.166Z"
   },
   "6477": {
     "market": "TWSE",
@@ -16000,6 +16000,15 @@
     "industry": "05",
     "website": "https://www.horngyu.com",
     "profileUpdatedAt": "2026-11-28T08:56:04.392Z"
+  },
+  "7889": {
+    "market": "TPEx",
+    "nameZh": "騰勢",
+    "nameEn": "TSA",
+    "fullNameEn": "",
+    "industry": "02",
+    "website": "https://tsagroup.com.tw/",
+    "profileUpdatedAt": "2026-12-04T09:43:55.166Z"
   },
   "8011": {
     "market": "TWSE",
