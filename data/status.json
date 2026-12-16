@@ -3,15 +3,15 @@
     "TWSE": {
       "consecutiveFetchFailures": 0,
       "ok": true,
-      "lastSuccessAt": "2026-12-15T12:46:43.065Z",
+      "lastSuccessAt": "2026-12-16T07:01:17.514Z",
       "newestPeriod": "2026-11",
-      "rows": 1077,
+      "rows": 1082,
       "lastError": null
     },
     "TPEx": {
       "consecutiveFetchFailures": 0,
       "ok": true,
-      "lastSuccessAt": "2026-12-15T12:46:43.065Z",
+      "lastSuccessAt": "2026-12-16T07:01:17.514Z",
       "newestPeriod": "2026-11",
       "rows": 900,
       "lastError": null,
@@ -19,8 +19,8 @@
     }
   },
   "profilesRefreshedAt": "2026-12-11T23:41:24.641Z",
-  "lastRunAt": "2026-12-15T12:46:43.065Z",
-  "lastChangeAt": "2026-12-13T06:28:56.168Z",
+  "lastRunAt": "2026-12-16T07:01:17.514Z",
+  "lastChangeAt": "2026-12-16T07:01:17.514Z",
   "pendingAlerts": [
     {
       "period": "2026-09",
@@ -23809,6 +23809,26 @@
     {
       "period": "2026-11",
       "code": "2891"
+    },
+    {
+      "period": "2026-11",
+      "code": "2816"
+    },
+    {
+      "period": "2026-11",
+      "code": "2882"
+    },
+    {
+      "period": "2026-11",
+      "code": "2887"
+    },
+    {
+      "period": "2026-11",
+      "code": "2892"
+    },
+    {
+      "period": "2026-11",
+      "code": "5880"
     }
   ],
   "profileFields": {
