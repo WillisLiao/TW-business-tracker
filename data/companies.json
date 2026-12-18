@@ -3434,8 +3434,8 @@
     "nameEn": "ZIPPY",
     "fullNameEn": "",
     "industry": "28",
-    "website": "www.zippy.com.tw/tw",
-    "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
+    "website": "https://www.zippy.com/tw/",
+    "profileUpdatedAt": "2026-12-18T06:40:02.478Z"
   },
   "2421": {
     "market": "TWSE",
@@ -13370,8 +13370,8 @@
     "nameEn": "Rafael Micro",
     "fullNameEn": "",
     "industry": "24",
-    "website": "http://www.rafaelmicro.com",
-    "profileUpdatedAt": "2026-10-20T03:43:46.784Z"
+    "website": "https://www.rafaelmicro.com/",
+    "profileUpdatedAt": "2026-12-18T06:40:53.998Z"
   },
   "6569": {
     "market": "TPEx",
@@ -16207,6 +16207,15 @@
     "industry": "24",
     "website": "www.alcormicro.com",
     "profileUpdatedAt": "2026-10-20T03:43:46.784Z"
+  },
+  "8058": {
+    "market": "TWSE",
+    "nameZh": "耐特",
+    "nameEn": "Nytex",
+    "fullNameEn": "",
+    "industry": "31",
+    "website": "https://www.nytex.com.tw",
+    "profileUpdatedAt": "2026-12-18T06:40:02.478Z"
   },
   "8059": {
     "market": "TPEx",
