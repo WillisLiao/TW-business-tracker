@@ -7903,12 +7903,12 @@
   },
   "3708": {
     "market": "TWSE",
-    "nameZh": "上緯投控",
+    "nameZh": "上緯控股",
     "nameEn": "Swancor",
     "fullNameEn": "",
     "industry": "35",
     "website": "http://www.swancor.com/tw/",
-    "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
+    "profileUpdatedAt": "2026-12-24T07:27:42.222Z"
   },
   "3709": {
     "market": "TPEx",
@@ -8998,6 +8998,15 @@
     "industry": "05",
     "website": "https://www.twmosa.com/tw",
     "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
+  },
+  "4565": {
+    "market": "TPEx",
+    "nameZh": "宏偉",
+    "nameEn": "Hong-Wei",
+    "fullNameEn": "",
+    "industry": "05",
+    "website": "http://www.volbin.com",
+    "profileUpdatedAt": "2026-12-24T07:27:43.203Z"
   },
   "4566": {
     "market": "TWSE",
@@ -15785,6 +15794,15 @@
     "website": "https://www.heron-neutron.com/",
     "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
   },
+  "7801": {
+    "market": "TPEx",
+    "nameZh": "華芸科技",
+    "nameEn": "ASUSTOR",
+    "fullNameEn": "",
+    "industry": "30",
+    "website": "https://www.asustor.com/",
+    "profileUpdatedAt": "2026-12-24T07:27:43.203Z"
+  },
   "7803": {
     "market": "TWSE",
     "nameZh": "雲象科技-創",
@@ -15956,6 +15974,15 @@
     "website": "https://greenet.com.tw/",
     "profileUpdatedAt": "2026-10-20T03:43:46.784Z"
   },
+  "7843": {
+    "market": "TWSE",
+    "nameZh": "英柏得",
+    "nameEn": "EmBestor",
+    "fullNameEn": "",
+    "industry": "24",
+    "website": "http://www.embestor.com",
+    "profileUpdatedAt": "2026-12-24T07:27:42.222Z"
+  },
   "7848": {
     "market": "TPEx",
     "nameZh": "騏億鑫",
@@ -15983,6 +16010,15 @@
     "website": "https://www.hermes-testing.com.tw/",
     "profileUpdatedAt": "2026-10-20T03:43:46.784Z"
   },
+  "7861": {
+    "market": "TWSE",
+    "nameZh": "貝爾威勒",
+    "nameEn": "BellWether",
+    "fullNameEn": "",
+    "industry": "28",
+    "website": "www.bellwether-corp.com",
+    "profileUpdatedAt": "2026-12-24T07:27:42.222Z"
+  },
   "7867": {
     "market": "TWSE",
     "nameZh": "特力屋",
@@ -16001,6 +16037,15 @@
     "website": "https://www.horngyu.com",
     "profileUpdatedAt": "2026-11-28T08:56:04.392Z"
   },
+  "7872": {
+    "market": "TPEx",
+    "nameZh": "登豐",
+    "nameEn": "GS",
+    "fullNameEn": "",
+    "industry": "24",
+    "website": "http://www.gstekic.com",
+    "profileUpdatedAt": "2026-12-24T07:27:43.203Z"
+  },
   "7889": {
     "market": "TPEx",
     "nameZh": "騰勢",
@@ -16009,6 +16054,15 @@
     "industry": "02",
     "website": "https://tsagroup.com.tw/",
     "profileUpdatedAt": "2026-12-04T09:43:55.166Z"
+  },
+  "7901": {
+    "market": "TWSE",
+    "nameZh": "大大寬頻",
+    "nameEn": "DADA Broadband",
+    "fullNameEn": "",
+    "industry": "27",
+    "website": "https://www.dadabroadband.com/",
+    "profileUpdatedAt": "2026-12-24T07:27:42.222Z"
   },
   "8011": {
     "market": "TWSE",
