@@ -3,7 +3,7 @@
     "TWSE": {
       "consecutiveFetchFailures": 0,
       "ok": true,
-      "lastSuccessAt": "2026-12-25T07:41:52.506Z",
+      "lastSuccessAt": "2026-12-26T07:18:35.688Z",
       "newestPeriod": "2026-11",
       "rows": 1090,
       "lastError": null
@@ -11,7 +11,7 @@
     "TPEx": {
       "consecutiveFetchFailures": 0,
       "ok": true,
-      "lastSuccessAt": "2026-12-25T07:41:52.506Z",
+      "lastSuccessAt": "2026-12-26T07:18:35.688Z",
       "newestPeriod": "2026-11",
       "rows": 900,
       "lastError": null,
@@ -19,7 +19,7 @@
     }
   },
   "profilesRefreshedAt": "2026-12-24T07:27:39.058Z",
-  "lastRunAt": "2026-12-25T07:41:52.506Z",
+  "lastRunAt": "2026-12-26T07:18:35.688Z",
   "lastChangeAt": "2026-12-18T06:39:44.204Z",
   "pendingAlerts": [
     {
