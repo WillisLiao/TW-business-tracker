@@ -5810,8 +5810,8 @@
     "nameEn": "HOTRON",
     "fullNameEn": "",
     "industry": "28",
-    "website": "http://www.hotron-ind.com/",
-    "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
+    "website": "https://www.hotron-ind.com/zh-tw",
+    "profileUpdatedAt": "2026-12-30T07:58:16.923Z"
   },
   "3093": {
     "market": "TPEx",
@@ -12272,8 +12272,8 @@
     "nameEn": "aiPlex",
     "fullNameEn": "",
     "industry": "26",
-    "website": "www.aiptek.com.tw",
-    "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
+    "website": "www.aiplex.ai",
+    "profileUpdatedAt": "2026-12-30T07:58:16.923Z"
   },
   "6226": {
     "market": "TWSE",
@@ -13571,6 +13571,15 @@
     "website": "www.ApBioCode.com/tw",
     "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
   },
+  "6599": {
+    "market": "TPEx",
+    "nameZh": "普達系統",
+    "nameEn": "Poindus",
+    "fullNameEn": "",
+    "industry": "25",
+    "website": "http://www.poindus.com",
+    "profileUpdatedAt": "2026-12-30T07:58:19.161Z"
+  },
   "6603": {
     "market": "TPEx",
     "nameZh": "富強鑫",
@@ -14689,12 +14698,12 @@
   },
   "6870": {
     "market": "TPEx",
-    "nameZh": "騰雲",
+    "nameZh": "騰雲*",
     "nameEn": "Turn Cloud",
     "fullNameEn": "",
     "industry": "36",
     "website": "https://www.turn2cloud.com",
-    "profileUpdatedAt": "2026-10-20T03:43:46.784Z"
+    "profileUpdatedAt": "2026-12-30T07:58:19.161Z"
   },
   "6872": {
     "market": "TPEx",
@@ -15650,6 +15659,15 @@
     "website": "https://www.sws.com.tw/",
     "profileUpdatedAt": "2026-10-20T03:39:10.703Z"
   },
+  "7762": {
+    "market": "TPEx",
+    "nameZh": "吉晟生",
+    "nameEn": "PET PHARM BIO",
+    "fullNameEn": "",
+    "industry": "22",
+    "website": "https://www.petpharmbio.com",
+    "profileUpdatedAt": "2026-12-30T07:58:19.161Z"
+  },
   "7765": {
     "market": "TWSE",
     "nameZh": "中華資安",
@@ -16045,6 +16063,24 @@
     "industry": "24",
     "website": "http://www.gstekic.com",
     "profileUpdatedAt": "2026-12-24T07:27:43.203Z"
+  },
+  "7874": {
+    "market": "TWSE",
+    "nameZh": "禾碩康-KY",
+    "nameEn": "NPIC-KY",
+    "fullNameEn": "",
+    "industry": "20",
+    "website": "https://npic-group.com/",
+    "profileUpdatedAt": "2026-12-30T07:58:16.923Z"
+  },
+  "7881": {
+    "market": "TPEx",
+    "nameZh": "科明",
+    "nameEn": "EYECARE",
+    "fullNameEn": "",
+    "industry": "22",
+    "website": "https://www.eyecaretech.com.tw",
+    "profileUpdatedAt": "2026-12-30T07:58:19.161Z"
   },
   "7889": {
     "market": "TPEx",
