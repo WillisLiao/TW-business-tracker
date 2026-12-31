@@ -3,23 +3,23 @@
     "TWSE": {
       "consecutiveFetchFailures": 0,
       "ok": true,
-      "lastSuccessAt": "2026-12-30T07:56:45.878Z",
+      "lastSuccessAt": "2026-12-31T07:58:44.904Z",
       "newestPeriod": "2026-11",
       "rows": 1090,
       "lastError": null
     },
     "TPEx": {
-      "consecutiveFetchFailures": 0,
+      "consecutiveFetchFailures": 1,
       "ok": true,
       "lastSuccessAt": "2026-12-30T07:56:45.878Z",
       "newestPeriod": "2026-11",
       "rows": 900,
-      "lastError": null,
-      "lastErrorAt": "2026-11-02T20:24:07.073Z"
+      "lastError": "The operation was aborted due to timeout",
+      "lastErrorAt": "2026-12-31T07:58:44.904Z"
     }
   },
   "profilesRefreshedAt": "2026-12-30T07:56:45.878Z",
-  "lastRunAt": "2026-12-30T07:56:45.878Z",
+  "lastRunAt": "2026-12-31T07:58:44.904Z",
   "lastChangeAt": "2026-12-18T06:39:44.204Z",
   "pendingAlerts": [
     {
